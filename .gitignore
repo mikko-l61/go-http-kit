@@ -1,0 +1,9 @@
+# mikko-l61/go-http-kit
+coverage/
+*.log
+*.bak
+build/
+.vscode/
+.env.local
+bin/
+*.test
